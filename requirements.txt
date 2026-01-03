@@ -1,0 +1,8 @@
+google-genai
+sqlalchemy
+python-dotenv
+mysql-connector-python
+pymysql
+python-dateutil
+requests
+cryptography
